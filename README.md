@@ -33,5 +33,5 @@ React · Express · MongoDB · JWT
 
 ## Experience
 
-- **Web Developer Intern**, Al Khazim Institute of Computer Science, UET Lahore (Oct 2025 to Jun 2026)
+- **Web Developer Intern**, Al-Khawarizmi Institute of Computer Science (KICS), UET Lahore (Oct 2025 to Jun 2026)
 - **Junior Web Developer Intern**, Algomative Technologies, remote (Aug to Oct 2025)
