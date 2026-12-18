@@ -1,6 +1,6 @@
 # Hi, I'm Areesha Sabir
 
-I'm a **MERN stack developer** from Lahore, Pakistan, and a Computer Science graduate of Hajvery University (December 2026). I build web apps from the pages people see to the API and database behind them.
+I'm a **MERN stack developer** from Lahore, Pakistan, and a Computer Science graduate of Hajvery University. I build web apps from the pages people see to the API and database behind them.
 
 I'm looking for a **junior full-stack or front-end developer** role.
 
